@@ -12,11 +12,3 @@ This project is a Laravel-based web application that provides user authenticatio
 - Google Maps JavaScript API
 - Browser Geolocation API
 
-
-
-# Installation & Setup
-
-1. Clone the project repository:
-   ```bash
-   git clone <repository-url>
-   cd auth-map
